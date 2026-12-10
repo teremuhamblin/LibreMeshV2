@@ -1,4 +1,4 @@
-# OS and editor files
+# Fichiers générés par les systèmes d’exploitation et les éditeurs
 .DS_Store
 Thumbs.db
 *.swp
@@ -7,7 +7,7 @@ Thumbs.db
 .idea/
 .vscode/
 
-# Local configuration and secrets
+# Configuration locale et secrets — ne jamais versionner de credentials
 .env
 .env.*
 !.env.example
@@ -18,7 +18,7 @@ Thumbs.db
 id_rsa*
 id_ed25519*
 
-# Build output: OpenWrt buildroot, firmware and package artifacts
+# Arbres et artefacts de compilation OpenWrt
 /openwrt-build/
 /build_dir/
 /staging_dir/
@@ -34,14 +34,14 @@ id_ed25519*
 *.apk
 *.sha256
 
-# Python tooling
+# Cache et environnements Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
 venv/
 
-# Logs and temporary files
+# Journaux et fichiers temporaires
 *.log
 *.tmp
 *.bak

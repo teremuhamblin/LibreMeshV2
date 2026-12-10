@@ -2,22 +2,23 @@
 
 ## Notre engagement
 
-Dans l’intérêt d’une communauté ouverte et accueillante, les personnes qui contribuent et participent au projet s’engagent à faire de la collaboration une expérience respectueuse, inclusive et sans harcèlement, quels que soient l’âge, l’origine, l’identité ou l’expression de genre, l’orientation sexuelle, le handicap, l’apparence, la religion, l’expérience ou la situation sociale.
+LibreMeshV2 souhaite offrir un espace ouvert, respectueux et accueillant à toutes les personnes qui contribuent au projet, quel que soit leur parcours, leur expérience ou leur identité. Nous nous engageons à faire de la collaboration une expérience constructive, inclusive et sans harcèlement.
 
 ## Comportements attendus
 
-- Employer un langage accueillant et respectueux.
+- Employer un langage accueillant, respectueux et adapté au contexte.
 - Écouter les points de vue différents et formuler les critiques de manière constructive.
-- Se concentrer sur les besoins du projet et accueillir les questions de bonne foi.
-- Respecter la vie privée et ne pas publier d’informations personnelles ou de secrets.
+- Se concentrer sur les besoins du projet et accueillir les questions posées de bonne foi.
+- Respecter la vie privée : ne pas publier d’informations personnelles, d’identifiants ou de secrets.
 - Reconnaître les contributions des autres et privilégier le dialogue technique.
+- Contribuer de façon à rendre les échanges accessibles et utiles à la communauté.
 
 ## Comportements inacceptables
 
-Le harcèlement, les insultes, les attaques personnelles, les propos discriminatoires, l’intimidation, la publication d’informations privées sans consentement et toute conduite visant à perturber ou menacer les participants ne sont pas acceptables.
+Le harcèlement, les insultes, les attaques personnelles, les propos discriminatoires, l’intimidation, la publication d’informations privées sans consentement et toute conduite visant à exclure ou à nuire à une personne sont inacceptables.
 
 ## Application et signalement
 
-Les personnes qui demandent le respect de ce code sont invitées à signaler les incidents au propriétaire ou aux mainteneurs du dépôt par un canal privé indiqué sur leur profil GitHub. Ne créez pas d’issue publique contenant des informations personnelles ou sensibles. Les mainteneurs examineront les signalements de façon impartiale et pourront modifier, masquer ou supprimer des contributions et limiter la participation des personnes responsables, de manière proportionnée à la situation.
+Pour signaler un incident, contactez en privé le propriétaire ou les mainteneurs du dépôt par un canal indiqué sur leur profil GitHub. Évitez de publier des détails personnels ou sensibles dans une issue ou une discussion. Les mainteneurs examineront le signalement avec discrétion et pourront demander des informations complémentaires ou prendre les mesures nécessaires pour protéger la communauté.
 
-Ce code s’applique aux espaces du projet et aux interactions lorsqu’une personne représente le projet. Il s’inspire du Contributor Covenant, version 2.1 : <https://www.contributor-covenant.org/version/2/1/code_of_conduct/>.
+Ce code s’applique aux espaces du projet et aux interactions lorsqu’une personne représente le projet. Il s’inspire du [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
