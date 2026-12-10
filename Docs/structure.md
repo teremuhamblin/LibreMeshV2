@@ -1,4 +1,6 @@
-# Structure du dépôt — LibreMesh v2.0
+# — LibreMesh v2.0
+
+### Structure du dépôt
 
 > **Statut :** proposition de fondation documentaire et technique. Cette arborescence définit une cible de développement, pas une déclaration de compatibilité matérielle ni une image stable prête à flasher. Les composants et profils ne seront considérés comme supportés qu’après tests reproductibles.
 
