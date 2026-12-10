@@ -1,3 +1,12 @@
+<!--
+##### Vous pouvez aussi le créer en ligne de commande avec la CLI GitHub : ###### mkdir LibreMesh && cd LibreMesh
+
+##### Collez le README ci-dessous dans README.md :
+###### git init && git add README.md && git commit -m "Initial commit: README"
+
+###### gh repo create LibreMesh --public --source=. --push
+-->
+
 <h1 align="center">LibreMesh</h1>
 
 <p align="center">
