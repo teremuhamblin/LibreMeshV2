@@ -1,0 +1,47 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Build output: OpenWrt buildroot, firmware and package artifacts
+/openwrt-build/
+/build_dir/
+/staging_dir/
+/bin/
+/dl/
+*.img
+*.img.gz
+*.bin
+*.itb
+*.trx
+*.sysupgrade
+*.ipk
+*.apk
+*.sha256
+
+# Python tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
