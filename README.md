@@ -1,4 +1,7 @@
+[![CI](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml/badge.svg)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
+
 # LibreMeshV2
+
 
 LibreMesh vise à faciliter la création de réseaux maillés communautaires construits sur OpenWrt. Le dépôt définit actuellement une **structure cible v2.0** ; il ne fournit pas encore d’images firmware validées.
 
