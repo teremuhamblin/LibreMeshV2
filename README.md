@@ -1,3 +1,5 @@
+[![CI](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml/badge.svg)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
+
 <div align="center">
 
 # LibreMeshV2
