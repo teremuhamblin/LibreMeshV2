@@ -71,7 +71,7 @@ L’objectif est de donner aux communautés davantage de contrôle sur leur infr
 
 ## 🗂️ Structure du dépôt
 [![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LibreMeshV2/blank.yml?branch=main&label=Actions&style=for-the-badge&color=ff69b4)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
-Voici l’inventaire des fichiers et répertoires actuellement présents à la racine et dans les dossiers documentaires/configuration :
+>>*Voici l’inventaire des fichiers et répertoires actuellement présents à la racine et dans les dossiers documentaires/configuration*
 
 ```text
 LibreMeshV2/
