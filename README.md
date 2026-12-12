@@ -6,17 +6,17 @@
 
 ### Des réseaux maillés communautaires, libres et résilients
 
-**Une fondation ouverte pour imaginer et construire des réseaux communautaires basés sur OpenWrt.**
+---
 
-[![Licence GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-ff69b4?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
-[![Statut — conception](https://img.shields.io/badge/statut-fondation%20%26%20conception-ff85b2?style=for-the-badge)](#-état-du-projet)
+**Une fondation ouverte pour imaginer et construire des réseaux communautaires basés sur OpenWrt.**
 [![OpenWrt](https://img.shields.io/badge/base-OpenWrt-ff69b4?style=for-the-badge&logo=openwrt&logoColor=white)](https://openwrt.org/)
-[![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-ff9ac2?style=for-the-badge&logo=github&logoColor=white)](CONTRIBUTING.md)
-[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LibreMeshV2/blank.yml?branch=main&label=Actions&style=for-the-badge&color=ff69b4)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
 
 </div>
 
+---
+
 > [!IMPORTANT]
+[![Statut — conception](https://img.shields.io/badge/statut-fondation%20%26%20conception-ff85b2?style=for-the-badge)](#-état-du-projet)
 > **LibreMeshV2 est actuellement une fondation documentaire et technique.** Ce dépôt ne fournit pas d’image firmware prête à flasher et ne déclare aucun modèle de routeur stable ou officiellement pris en charge. La CI actuelle est un workflow de démarrage, pas une validation de firmware.
 
 ## Sommaire
@@ -70,7 +70,7 @@ L’objectif est de donner aux communautés davantage de contrôle sur leur infr
 | [Licence](LICENSE) | Texte de la licence GPL-3.0 |
 
 ## 🗂️ Structure du dépôt
-
+[![CI](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LibreMeshV2/blank.yml?branch=main&label=Actions&style=for-the-badge&color=ff69b4)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
 Voici l’inventaire des fichiers et répertoires actuellement présents à la racine et dans les dossiers documentaires/configuration :
 
 ```text
@@ -114,7 +114,7 @@ make test
 `make test` indique explicitement qu’aucun test firmware n’est configuré à ce stade. Avant tout déploiement matériel, vérifiez les exigences et avertissements de [`Docs/structure.md`](Docs/structure.md).
 
 ## 🤝 Contribution
-
+[![Contributions bienvenues](https://img.shields.io/badge/contributions-bienvenues-ff9ac2?style=for-the-badge&logo=github&logoColor=white)](CONTRIBUTING.md)
 Les contributions sont les bienvenues, en particulier pour améliorer la documentation, préciser l’architecture et définir des validations reproductibles.
 
 1. Consultez [`CONTRIBUTING.md`](CONTRIBUTING.md) et les documents concernés.
@@ -135,6 +135,8 @@ Ne publiez pas de vulnérabilité exploitable dans une issue ou une discussion p
 - [Discussions](https://github.com/teremuhamblin/LibreMeshV2/discussions)
 
 ## 📄 Licence
+
+[![Licence GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-ff69b4?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
 
 Le dépôt est distribué sous licence [GNU GPL-3.0](LICENSE). OpenWrt et les dépendances éventuelles peuvent relever de licences distinctes ; leurs conditions et attributions devront être conservées avec les composants concernés.
 
