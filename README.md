@@ -9,12 +9,16 @@
 
 **Une fondation ouverte pour imaginer et construire des réseaux communautaires basés sur OpenWrt.**
 
+---
+
 [![OpenWrt](https://img.shields.io/badge/base-OpenWrt-00a8a8?style=for-the-badge&logo=openwrt&logoColor=white)](https://openwrt.org/)
 [![Statut](https://img.shields.io/badge/statut-fondation%20%26%20conception-f0a14a?style=for-the-badge)](#-état-du-projet)
 [![Licence GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-536dfe?style=for-the-badge&logo=gnu&logoColor=white)](LICENSE)
 [![Actions](https://img.shields.io/github/actions/workflow/status/teremuhamblin/LibreMeshV2/blank.yml?branch=main&label=Actions&style=for-the-badge)](https://github.com/teremuhamblin/LibreMeshV2/actions/workflows/blank.yml)
 
 <br>
+
+---
 
 [Découvrir le projet](#-à-propos) · [Lire la documentation](#-documentation) · [Contribuer](#-contribution)
 
