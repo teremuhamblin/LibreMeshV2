@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="title desc">
+  <title id="title">Topologie d’un réseau maillé communautaire</title>
+  <desc id="desc">Des clients se connectent à des nœuds pairs interconnectés, avec une passerelle Internet facultative.</desc>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#142533"/><stop offset="1" stop-color="#172e39"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#000" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect x="2" y="2" width="896" height="296" rx="24" fill="url(#panel)" stroke="#2b4855" stroke-width="2"/>
+  <text x="34" y="42" fill="#b4e6e5" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2">UN RÉSEAU LOCAL, PLUSIEURS CHEMINS</text>
+  <g fill="none" stroke="#4bd1c8" stroke-width="3" stroke-linecap="round" opacity=".85">
+    <path d="M180 151 352 115M180 151 350 218M352 115 544 158M350 218 544 158M544 158 719 109"/>
+  </g>
+  <g fill="none" stroke="#a1a5ff" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round" opacity=".85">
+    <path d="M352 115 350 218M544 158 719 218"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="58" y="119" width="122" height="64" rx="18" fill="#203646" stroke="#9ca8ff" stroke-width="2"/>
+    <rect x="292" y="82" width="120" height="66" rx="18" fill="#203c45" stroke="#56d8d0" stroke-width="2"/>
+    <rect x="290" y="185" width="120" height="66" rx="18" fill="#203c45" stroke="#56d8d0" stroke-width="2"/>
+    <rect x="484" y="125" width="120" height="66" rx="18" fill="#203c45" stroke="#56d8d0" stroke-width="2"/>
+    <rect x="660" y="76" width="120" height="66" rx="18" fill="#3a3429" stroke="#e9b65f" stroke-width="2"/>
+    <rect x="660" y="185" width="120" height="66" rx="18" fill="#203646" stroke="#9ca8ff" stroke-width="2"/>
+  </g>
+  <g text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, sans-serif">
+    <text x="119" y="146" fill="#b6beff" font-size="22">◉</text><text x="119" y="168" fill="#d0dfe8" font-size="13" font-weight="650">Clients locaux</text>
+    <text x="352" y="110" fill="#68e1d9" font-size="22">⌁</text><text x="352" y="133" fill="#d0dfe8" font-size="13" font-weight="650">Nœud pair A</text>
+    <text x="350" y="213" fill="#68e1d9" font-size="22">⌁</text><text x="350" y="236" fill="#d0dfe8" font-size="13" font-weight="650">Nœud pair B</text>
+    <text x="544" y="153" fill="#68e1d9" font-size="22">⌁</text><text x="544" y="176" fill="#d0dfe8" font-size="13" font-weight="650">Nœud pair C</text>
+    <text x="720" y="104" fill="#f3c975" font-size="22">↗</text><text x="720" y="127" fill="#f3d9a8" font-size="13" font-weight="650">Passerelle optionnelle</text>
+    <text x="720" y="213" fill="#b6beff" font-size="22">⌁</text><text x="720" y="236" fill="#d0dfe8" font-size="13" font-weight="650">Extension du maillage</text>
+  </g>
+  <text x="34" y="278" fill="#9bb6bf" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="12">Illustration conceptuelle · les liaisons et profils restent à valider</text>
+</svg>
